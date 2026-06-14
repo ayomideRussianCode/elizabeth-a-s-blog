@@ -1,0 +1,51 @@
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.5rem 0 1rem;
+  border-bottom: 0.5px solid var(--border);
+  margin-bottom: 2.5rem;
+}
+
+.logo {
+  font-family: var(--font-serif);
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--wine);
+  letter-spacing: 0.02em;
+}
+
+.links {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.links button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 13px;
+  color: var(--muted);
+  font-family: var(--font-sans);
+  transition: color 0.15s;
+  padding: 0;
+}
+
+.links button:hover,
+.links button.active {
+  color: var(--wine);
+}
+
+.adminBtn {
+  background: var(--wine) !important;
+  color: #f5e8ea !important;
+  padding: 5px 12px !important;
+  border-radius: 6px !important;
+  font-size: 12px !important;
+}
+
+.adminBtn:hover {
+  opacity: 0.85;
+  color: #f5e8ea !important;
+}
